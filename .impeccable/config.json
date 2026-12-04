@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "gkgkggg/templates/index.html"
+        ],
+        "createdAt": "2026-12-04T19:11:59.412Z",
+        "reason": "Codex verified browser computed styles on 2026-12-05: h1 36px vs introduction 15px (2.4x), preview h2 18px vs metadata 12px (1.5x). Typography is in external Flask-linked CSS; standalone template detection is a false positive."
+      }
+    ]
+  }
+}
