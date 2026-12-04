@@ -1,0 +1,25 @@
+test_api_styles_and_invalid_upload (test_photosketch.PhotoSketchTests.test_api_styles_and_invalid_upload) ... ok
+test_cli_output_and_overwrite_protection (test_photosketch.PhotoSketchTests.test_cli_output_and_overwrite_protection) ... ok
+test_invalid_parameters_are_rejected (test_photosketch.PhotoSketchTests.test_invalid_parameters_are_rejected) ... C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\ast.py:264: ResourceWarning: unclosed file <_io.FileIO name='C:\\Users\\admin\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{dcc6193c-7a4b-463f-969b-fa241fb6810c}\\Temp\\tmpg1zs27t6' mode='rb+' closefd=True>
+  yield field, getattr(node, field)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\ast.py:264: ResourceWarning: unclosed file <_io.FileIO name='C:\\Users\\admin\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{dcc6193c-7a4b-463f-969b-fa241fb6810c}\\Temp\\tmpu_t0p716' mode='rb+' closefd=True>
+  yield field, getattr(node, field)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\ast.py:264: ResourceWarning: unclosed file <_io.FileIO name='C:\\Users\\admin\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{dcc6193c-7a4b-463f-969b-fa241fb6810c}\\Temp\\tmpg9encxvi' mode='rb+' closefd=True>
+  yield field, getattr(node, field)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_large_image_is_resized (test_photosketch.PhotoSketchTests.test_large_image_is_resized) ... C:\Users\admin\AppData\Local\Programs\Python\Python312\Lib\ast.py:280: ResourceWarning: unclosed file <_io.FileIO name='C:\\Users\\admin\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{dcc6193c-7a4b-463f-969b-fa241fb6810c}\\Temp\\tmpj7g_xs0u' mode='rb+' closefd=True>
+  yield item
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_oversized_request_is_rejected (test_photosketch.PhotoSketchTests.test_oversized_request_is_rejected) ... ok
+test_parameters_change_output (test_photosketch.PhotoSketchTests.test_parameters_change_output) ... ok
+test_styles_preserve_size_and_original (test_photosketch.PhotoSketchTests.test_styles_preserve_size_and_original) ... ok
+test_unicode_path_and_png_round_trip (test_photosketch.PhotoSketchTests.test_unicode_path_and_png_round_trip) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.697s
+
+OK

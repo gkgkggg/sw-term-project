@@ -25,6 +25,7 @@ def create_app():
 
     @app.post("/api/transform")
     def process():
+        upload = None
         try:
             upload = request.files.get("image")
             if upload is None or not upload.filename:
@@ -46,6 +47,9 @@ def create_app():
                                      "texture": settings.texture})
         except ValueError as exc:
             return jsonify(error=str(exc)), 400
+        finally:
+            if upload is not None:
+                upload.close()
 
     @app.errorhandler(RequestEntityTooLarge)
     def too_large(_error):
