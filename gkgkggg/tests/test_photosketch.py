@@ -13,6 +13,7 @@ from photosketch.core import Settings, decode_image, encode_png, transform
 class PhotoSketchTests(unittest.TestCase):
     def setUp(self):
         self.photo = cv2.imdecode(np.fromfile(Path('samples/ducks.jpg'), np.uint8), cv2.IMREAD_COLOR)
+        self.photo = cv2.resize(self.photo, (480, 216), interpolation=cv2.INTER_AREA)
         self.data = encode_png(self.photo)
         self.client = create_app().test_client()
 
