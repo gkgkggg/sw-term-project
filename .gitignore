@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+gkgkggg/exports/
+*.log
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
