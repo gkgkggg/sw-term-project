@@ -63,5 +63,11 @@ CLI로 `exports/ducks_pencil.png`도 실제 생성해 PNG 결과를 확인함.
 결과 영역 제목 18px / 메타데이터 12px (1.5배). 모바일 CSS도 큰 제목 28px / 본문 13px로 지정되어 있다.
 실제 화면의 크기 구분이 충분하므로 스타일을 유지했다. 외부 CSS를 연결하는 Flask 템플릿의
 `flat-type-hierarchy` 경고를 오탐으로 판정하고 `.impeccable/config.json`에
-`gkgkggg/templates/index.html` 한 파일·해당 규칙만 적용되는 예외와 검증 근거를 저장했다.
+`202439690_심영진/templates/index.html` 한 파일·해당 규칙만 적용되는 예외와 검증 근거를 저장했다.
 다른 규칙과 파일의 검사는 유지한다.
+
+## 폴더명 변경
+
+2026-12-06 사용자 요청으로 프로젝트 폴더를 `gkgkggg`에서 `202439690_심영진`으로 변경했다.
+README 링크·실행 경로·출력 제외 경로·파일 범위 검사 예외를 함께 갱신했다.
+GitHub 계정명과 저장소 주소는 유지한다.

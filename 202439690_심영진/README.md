@@ -1,6 +1,6 @@
 # PhotoSketch — 사진을 그림으로
 
-**Group 65 · GitHub ID: gkgkggg · 팀원별 개별 개발 프로젝트**
+**Group 65 · 202439690 심영진 · GitHub ID: gkgkggg · 팀원별 개별 개발 프로젝트**
 
 OpenCV를 활용해 사진을 **연필 스케치, 펜화, 카툰**으로 바꾸는 로컬 프로그램입니다.
 브라우저에서 사진과 설정을 선택하고 원본·결과를 비교한 다음 PNG를 저장합니다.
@@ -24,7 +24,7 @@ OpenCV를 활용해 사진을 **연필 스케치, 펜화, 카툰**으로 바꾸�
 저장소를 내려받고 PowerShell에서 다음을 실행합니다.
 
 ```powershell
-cd sw-term-project\gkgkggg
+cd sw-term-project\202439690_심영진
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe app.py
@@ -43,7 +43,7 @@ Python이 설치되지 않았다면 [Python 공식 웹사이트](https://www.pyt
 
 ### CLI 실행
 
-아래 명령은 현재 폴더가 `gkgkggg`이고 `.venv`를 위 설명대로 만든 경우입니다.
+아래 명령은 현재 폴더가 `202439690_심영진`이고 `.venv`를 위 설명대로 만든 경우입니다.
 
 ```powershell
 .\.venv\Scripts\python.exe cli.py samples\ducks.jpg --style pencil --strength 65 --texture 45 -o exports\ducks_pencil.png
@@ -96,7 +96,7 @@ PNG 투명도는 유지하지 않고 일반 컬러 이미지로 변환합니다.
 ## 구조
 
 ```text
-gkgkggg/
+202439690_심영진/
 ├── app.py                  # 로컬 Flask 서버
 ├── cli.py                  # 명령줄 변환
 ├── photosketch/core.py      # 공통 변환 알고리즘

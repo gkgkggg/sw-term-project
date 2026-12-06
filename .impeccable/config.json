@@ -7,10 +7,10 @@
         "rule": "flat-type-hierarchy",
         "value": "*",
         "files": [
-          "gkgkggg/templates/index.html"
+          "202439690_심영진/templates/index.html"
         ],
-        "createdAt": "2026-12-04T19:11:59.412Z",
-        "reason": "Codex verified browser computed styles on 2026-12-05: h1 36px vs introduction 15px (2.4x), preview h2 18px vs metadata 12px (1.5x). Typography is in external Flask-linked CSS; standalone template detection is a false positive."
+        "createdAt": "2026-12-06T06:31:40.494Z",
+        "reason": "Renamed project directory at user request. Browser verified h1 36px vs body 15px and result heading 18px vs metadata 12px; external Flask-linked CSS is not resolved by standalone template detector."
       }
     ]
   }
