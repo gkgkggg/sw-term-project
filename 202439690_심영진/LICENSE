@@ -20,4 +20,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-The sample photo samples/ducks.jpg is excluded from this software license.
+The photos in samples/ and their transformed image examples in docs/ are
+excluded from this software license.

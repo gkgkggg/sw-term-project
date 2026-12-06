@@ -81,12 +81,37 @@ Python이 설치되지 않았다면 [Python 공식 웹사이트](https://www.pyt
 
 ## 실행 결과 예시
 
-샘플 원본은 이 과제 작업에 사용자가 제공한 하천의 오리 사진입니다.
-사진 사용 범위는 과제 데모이며 별도 제3자 사진을 다운로드하지 않았습니다.
+사용자가 제공한 **오리·하늘 풍경·기차역 사진**으로 실행한 예시입니다.
+각 표의 첫 번째 열은 원본이며, 뒤의 세 열은 같은 원본에서 변환한 결과입니다.
+모든 결과는 **선 강도 50, 질감 50**을 사용했습니다. 이미지를 누르면 크게 볼 수 있습니다.
+추가한 하늘 풍경·기차역 원본은 전달받은 JPG 파일을 재압축하지 않고 그대로 보관했습니다.
 
-| 연필 스케치 | 펜화 | 카툰 |
-|---|---|---|
-| ![연필](docs/demo_pencil.png) | ![펜화](docs/demo_ink.png) | ![카툰](docs/demo_cartoon.png) |
+### 하천의 오리
+
+| 원본 | 연필 스케치 | 펜화 | 카툰 |
+|---|---|---|---|
+| ![오리 원본](samples/ducks.jpg) | ![오리 연필 스케치](docs/demo_pencil.png) | ![오리 펜화](docs/demo_ink.png) | ![오리 카툰](docs/demo_cartoon.png) |
+
+### 하늘과 풀밭 풍경
+
+| 원본 | 연필 스케치 | 펜화 | 카툰 |
+|---|---|---|---|
+| ![하늘 풍경 원본](samples/landscape.jpg) | ![하늘 풍경 연필 스케치](docs/examples/landscape_pencil.png) | ![하늘 풍경 펜화](docs/examples/landscape_ink.png) | ![하늘 풍경 카툰](docs/examples/landscape_cartoon.png) |
+
+### 기차역의 기관차
+
+| 원본 | 연필 스케치 | 펜화 | 카툰 |
+|---|---|---|---|
+| ![기차역 원본](samples/train.jpg) | ![기차역 연필 스케치](docs/examples/train_pencil.png) | ![기차역 펜화](docs/examples/train_ink.png) | ![기차역 카툰](docs/examples/train_cartoon.png) |
+
+예시를 다시 생성하려면 프로젝트 폴더에서 다음 명령을 실행합니다.
+
+```powershell
+.\.venv\Scripts\python.exe scripts\generate_examples.py
+```
+
+입력·출력 파일의 해시와 사용 설정은 [예시 생성 기록](docs/examples/manifest.json)에 있습니다.
+사진은 과제 데모용으로 포함하며, 소스 코드의 MIT 라이선스 적용 대상에서는 제외합니다.
 
 사진에 따라 배경 무늬가 강하게 남거나 세부 윤곽선이 사라질 수 있습니다.
 두 슬라이더를 조절해서 결과를 비교하세요. 큰 사진은 처리 크기를 줄이므로
@@ -102,8 +127,9 @@ PNG 투명도는 유지하지 않고 일반 컬러 이미지로 변환합니다.
 ├── photosketch/core.py      # 공통 변환 알고리즘
 ├── templates/index.html    # 한국어 웹 화면
 ├── static/                 # 스타일, 비교·저장 동작
-├── samples/ducks.jpg        # 샘플 원본
+├── samples/                # 오리·풍경·기차역 원본
 ├── docs/                   # 데모 이미지, 검증 기록
+├── scripts/                # 예시 변환 결과 재생성
 ├── tests/                  # 변환 및 API 검증
 └── requirements.txt
 ```
@@ -131,5 +157,5 @@ PNG 투명도는 유지하지 않고 일반 컬러 이미지로 변환합니다.
 ## 라이선스
 
 새로 작성한 프로그램 소스는 [MIT License](LICENSE)로 제공합니다.
-샘플 사진은 MIT 소스 라이선스의 대상에 포함하지 않습니다.
+샘플 사진과 해당 사진의 변환 결과는 MIT 소스 라이선스의 대상에 포함하지 않습니다.
 OpenCV, NumPy, Flask는 각각의 원래 라이선스를 따릅니다.

@@ -1,0 +1,89 @@
+[
+  {
+    "source": "samples/ducks.jpg",
+    "source_sha256": "ee6e681136dc2e050406318ec46e81ed855e07c401db12dd50effa9485c1c546",
+    "width": 1613,
+    "height": 726,
+    "results": [
+      {
+        "path": "docs/demo_pencil.png",
+        "style": "pencil",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "cb360a777a0552fb0dc83f80b91c10ce3012125d1b01fabe7dd1b54e5db78ee2"
+      },
+      {
+        "path": "docs/demo_ink.png",
+        "style": "ink",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "0d97a9a38352ac333e89ea6cfd0e5f7b27d7cc35d0e164edfaf24d27bfd0ff00"
+      },
+      {
+        "path": "docs/demo_cartoon.png",
+        "style": "cartoon",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "12baac887fe816bdd53d708d782937fc3d13a6f3f819ca5f57d8858af2d94541"
+      }
+    ]
+  },
+  {
+    "source": "samples/landscape.jpg",
+    "source_sha256": "d90bd25f07a33bef777f42fbff391191adbe3880ec6291659803313722e23550",
+    "width": 726,
+    "height": 1613,
+    "results": [
+      {
+        "path": "docs/examples/landscape_pencil.png",
+        "style": "pencil",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "e6fbb82e01e57c8984f89003ffba6252e59abba78a0bcd025d409064256b2f2e"
+      },
+      {
+        "path": "docs/examples/landscape_ink.png",
+        "style": "ink",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "fe2fea37300a5a1bd86569c134ad98a29e57232cef02d506209c11bc8fec7bb7"
+      },
+      {
+        "path": "docs/examples/landscape_cartoon.png",
+        "style": "cartoon",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "1094b570c1e79127e7a967f74fea6181eeec073b2774a11e95e52535f163e009"
+      }
+    ]
+  },
+  {
+    "source": "samples/train.jpg",
+    "source_sha256": "dcd7d4f34e4e52f207c8097a3493d419d9f14d297e1c51106e9b796308f2b568",
+    "width": 1613,
+    "height": 726,
+    "results": [
+      {
+        "path": "docs/examples/train_pencil.png",
+        "style": "pencil",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "2ebd4a7fe2d91997e9eca0247a0145fad08a1d581af0da20bc36bef07c4816a9"
+      },
+      {
+        "path": "docs/examples/train_ink.png",
+        "style": "ink",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "d47801a4e17f71cb1f583a55483fdc6d274372cc963a4fba2941d8a1cc3a2d1d"
+      },
+      {
+        "path": "docs/examples/train_cartoon.png",
+        "style": "cartoon",
+        "strength": 50,
+        "texture": 50,
+        "sha256": "eb19dd3f886e89391df488f2fdb302cfe90ea8eaf585d02431f705b4a4c8918c"
+      }
+    ]
+  }
+]
